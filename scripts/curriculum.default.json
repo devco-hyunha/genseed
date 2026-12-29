@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "stages": [
+    {
+      "name": "stage1_basic_language",
+      "target_steps": 10000,
+      "max_regression_bpb": null,
+      "source_weights": {
+        "tiny-ko-stories": 0.35,
+        "tinystories-korean-translation": 0.35,
+        "aihub-derived-story": 0.05,
+        "wiki": 0.20,
+        "literature": 0.05
+      }
+    },
+    {
+      "name": "stage2_foundational_knowledge",
+      "target_steps": 25000,
+      "max_regression_bpb": 0.05,
+      "source_weights": {
+        "tiny-ko-stories": 0.10,
+        "tinystories-korean-translation": 0.10,
+        "wiki": 0.50,
+        "literature": 0.15,
+        "edu": 0.15
+      }
+    },
+    {
+      "name": "stage3_general_base",
+      "target_steps": 50000,
+      "max_regression_bpb": 0.05,
+      "source_weights": {
+        "tiny-ko-stories": 0.05,
+        "tinystories-korean-translation": 0.05,
+        "wiki": 0.35,
+        "literature": 0.15,
+        "edu": 0.20,
+        "qa": 0.20
+      }
+    }
+  ]
+}
